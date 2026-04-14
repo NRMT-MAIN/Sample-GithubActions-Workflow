@@ -1,0 +1,18 @@
+name: "Hello World Workflow"
+
+# This workflow will run on every push to the main and productions branches and will simply print "Hello World!" to the console.
+on: 
+    push:
+        branches:
+        - main
+        - productions
+
+jobs:
+  hello: # Name of the job
+    runs-on: ubuntu-latest # Type of environment to run the job on , machine are called runners
+    steps:
+      - name: "Print Hello World" # Name of the step
+        run: echo "Hello World!" # Command to run in the step
+
+
+
