@@ -1,3 +1,4 @@
 Welcome to the sample github actions workflows.
 
-Saample workflows
+Sample workflows : 
+1. Added First Workflows.
